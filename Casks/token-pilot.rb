@@ -1,6 +1,6 @@
 cask "token-pilot" do
-  version "0.4.12"
-  sha256 "2a8fa1971ed28469bcf1e6ba7e063ed9b9089c6b3840a5cb163e226c1dde833c"
+  version "0.5.0"
+  sha256 "335d5647383e00021b4b142636b1d15f44ae7a0624b50d69f5c818815b0051fd"
 
   url "https://github.com/anthonyhann/token-pilot/releases/download/v#{version}/token-pilot_#{version}_aarch64.dmg"
   name "token-pilot"
